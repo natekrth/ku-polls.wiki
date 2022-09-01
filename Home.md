@@ -3,6 +3,6 @@ Project documentation for the KU poll web application project.
 KU Polls Application
 
 [[Vision statement]]  
-[[Requirement]]  
+[[Requirements]]  
 [[Development Plan]]  
 [[Iteration 1 Plan]]  
