@@ -13,7 +13,8 @@ SurveyMonkey has limits on free forms, including limits on the number of survey 
 
 For the KU community who want to conduct surveys and polls within the community, our product is an easy to use web application that allows people to create or participate in polls and surveys, and view or modify one's choice any time during the polling period.
 
-> 1. Landing page shows a list of available poll questions:
+1. Landing page shows a list of available poll questions.
+2. Authenticated user can submit his choice on a poll. In this mock-up the user has not authenticated yet, so there is a "Please Login" link instead of "Submit Vote" button.
 
 ## Main Features
 
