@@ -59,5 +59,3 @@ The application will be implemented in 3 iterations. Each iteration has a durati
 * *Add your own technology & tools. You should update this during the project if you add/change your tools*.
 
 ## Open Issues
-* How to respond to Pull Requests on an individual project?
-* Do we have time to add deployment to a cloud service?
