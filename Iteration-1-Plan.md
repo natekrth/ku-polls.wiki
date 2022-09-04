@@ -9,6 +9,10 @@ A working web app that displays poll questions, allows a visitor to select a pol
 5. Poll questions and choices are saved to a database.
 6. Poll questions are created using the admin interface (no custom interface yet).
 
+## Milestone
+1. Application displays a list of active polls and allows voting on each poll.
+2. Application shows total "votes" for each choice in a poll. Results are persistent across restart.
+
 ## Tasks
 All tasks should be recorded on [Project Board for Iteration 1](https://github.com/ku-polls-example/ku-polls/projects/1).
 
