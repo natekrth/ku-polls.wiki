@@ -14,7 +14,7 @@ A working web app that displays poll questions, allows a visitor to select a pol
 2. Application shows total "votes" for each choice in a poll. Results are persistent across restart.
 
 ## Tasks
-All tasks should be recorded on [Project Board for Iteration 1](https://github.com/ku-polls-example/ku-polls/projects/1).
+All tasks should be recorded on [Project Board for Iteration 1](https://github.com/users/natekrth/projects/1/views/1).
 
 1. Create a task board on Github for this iteration, and enter tasks.
 2. Create a polls application with `Question` and `Choice` model classes (Tutorial part 2).
