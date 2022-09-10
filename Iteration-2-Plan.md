@@ -21,8 +21,8 @@ All tasks are recorded on [Project Board for Iteration 2](https://github.com/use
 1. Create a task board on Github iteration 2, and create tasks.
 2. Implement Question class.
    * add `end_date` attribute about ending date for voting.
-   * add method `is_published` .
-   * add `can_vote`.
+   * add method `is_published`.
+   * add method `can_vote`.
 3. Create unit tests for `is_published` and `can_vote`.
 4. Implement redirect user to polls index page and show error message when user try to navigates to poll detail page when voting is not allowed.
 5. Implement redirect user from base URL to the polls index page.
