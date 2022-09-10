@@ -23,5 +23,5 @@ All tasks are recorded on [Project Board for Iteration 2](https://github.com/use
 2. Perfect navigation between pages.
 3. User not allowed to reach voting page after the end date (Redirect and Error massage is shown).
 4. User can view result of each poll at anytime.
-5. See Improvement of User Interface 
+5. Improvement of User Interface can be seen.
 6. Iteration2 branch is deployable
