@@ -16,7 +16,7 @@ The Goal of Iteration 3 is to add user authentication to allow each user only 1 
 
 
 ## Tasks
-All tasks are recorded on [Project Board for Iteration 3](https://github.com/users/natekrth/projects/1/views/4).
+All tasks are recorded on [Project Board for Iteration 3](https://github.com/users/natekrth/projects/1/views/4?layout=board).
 
 1. Enable Authentication by Django.
 2. Add login and logout feature.
