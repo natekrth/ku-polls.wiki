@@ -30,8 +30,9 @@ All tasks are recorded on [Project Board for Iteration 3](https://github.com/use
 
 ## Evaluation Criteria
 1. Pass all tests.
-2. User can vote only 1 vote per poll.
-3. User is able to login and logout
-4. User can change the vote in voting period and old vote will be replace by new vote.
-5. User can see his/her previous vote at the voting page.
-6. Iteration3 branch is deployable.
+2. User is able to login and logout
+3. User can vote only 1 vote per poll.
+4. Only authenticated user can vote.
+5. Only authenticated user can change the vote in voting period and old vote will be replace by new vote.
+6. User can see his/her previous vote at the voting page.
+7. Iteration3 branch is deployable.
