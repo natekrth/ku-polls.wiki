@@ -24,7 +24,7 @@ All tasks are recorded on [Project Board for Iteration 3](https://github.com/use
 4. Redirect user after user login and logout.
 5. Add authentication checks in the views. It is require the user to logged in to access some pages/views.
 6. Pre-selected radio button when the user already vote.
-7. Run unit test from Iteration 1.
+7. Run unit test from Iteration 1 and Iteration2.
    * All tests must pass.
    * Fail : fix it and test again.
 
