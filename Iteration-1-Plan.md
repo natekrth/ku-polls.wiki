@@ -45,5 +45,5 @@ All tasks should be recorded on [Project Board for Iteration 1](https://github.c
 8. All code committed to Github on `iteration1` branch and merged into `master`.
 
 ## Retrospective
-I have problem with the styling with css because some how django have some problem showing the style after run the server.
+I have problem with the styling with css because some how Django have some problem showing the style after run the server.
 I just learn about how to use iterative software process for the first time and I just learn how to use Django so, This take a lot of time trying to understand the concepts, ideas, and hands on.
