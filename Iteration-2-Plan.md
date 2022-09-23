@@ -47,4 +47,4 @@ All tasks are recorded on [Project Board for Iteration 2](https://github.com/use
 6. Iteration2 branch is deployable.
 
 ## Retrospective
-In this iteration not taking too long. I think the hard part for this iteration is the navigation between pages. I take a lot of time finding how to navigate and redirect user to different pages.
+In this iteration not taking too long. I think the hard part for this iteration is the navigation between pages. I take a lot of time finding and learning how to navigate and redirect user to different pages. 
