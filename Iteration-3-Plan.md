@@ -37,3 +37,6 @@ All tasks are recorded on [Project Board for Iteration 3](https://github.com/use
 5. Only authenticated user can change the vote in voting period and old vote will be replace by new vote.
 6. User can see his/her previous vote at the voting page.
 7. Iteration3 branch is deployable.
+
+## Retrospective
+In this Iteration, I tried start working earlier than iteration1 and Iteration2 since I think this iteration have more work to be done and It looks harder. This is the take the longest time to be done since we focus on authenticated user, 1 user 1 vote per poll. I learn a lot in this iteration because I need to find the way to authenticate the user and how to keep the previous vote to show the previous vote in the detail page.
